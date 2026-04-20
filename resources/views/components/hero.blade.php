@@ -1,41 +1,38 @@
-<section class="bg-[#F5F5F7] py-24">
+<section class="bg-[#F5F5F7] pt-[64px] pb-12">
 
-  <div class="max-w-7xl mx-auto px-6 text-center">
+  <div class="max-w-[1440px] mx-auto px-4 lg:px-6">
 
-    {{-- ===================== --}}
-    {{-- HEADER --}}
-    {{-- ===================== --}}
-    <p class="text-sm text-gray-500 mb-4">
-      — Digital Experience & Design Studio
-    </p>
+    {{-- META --}}
+    <div class="flex justify-between text-xs tracking-wide text-gray-700 mb-6 font-medium">
+      <span>Digital Experience and Design Studio</span>
+      <span>Based in Indonesia</span>
+    </div>
 
-    <h1 class="text-[clamp(48px,6vw,100px)] font-semibold text-gray-900 leading-[1.05] tracking-tight max-w-5xl mx-auto mb-6">
-      Crafting Digital Experiences for Real Business Impact
+    {{-- HERO --}}
+    <h1 class="text-[clamp(48px,7vw,110px)] leading-[1.05] tracking-tight font-semibold text-gray-900">
+
+      <span class="block whitespace-nowrap">
+        Crafting Digital Experiences
+      </span>
+
+      <span class="block">
+        for Real Business Impact
+      </span>
+
     </h1>
 
-    <p class="text-gray-600 text-lg max-w-2xl mx-auto mb-10">
-      We help brands grow through thoughtful branding, reliable WordPress development,
-      and user-centered digital design that delivers measurable results.
-    </p>
+    {{-- BOTTOM --}}
+    <div class="flex flex-col lg:flex-row justify-between items-end mt-10 gap-8">
 
-    {{-- TAGS --}}
-    <div class="flex flex-wrap justify-center gap-3 mb-16">
+      <p class="text-gray-600 text-xl max-w-lg leading-relaxed">
+        We help brands grow through thoughtful branding, reliable website development,
+        and user-centered digital design that delivers measurable results.
+      </p>
 
-      <span class="px-4 py-2 border border-gray-300 rounded-full text-sm text-gray-700">
-        Website Development
-      </span>
-
-      <span class="px-4 py-2 border border-gray-300 rounded-full text-sm text-gray-700">
-        Identity Crafting
-      </span>
-
-      <span class="px-4 py-2 border border-gray-300 rounded-full text-sm text-gray-700">
-        Social Media Management
-      </span>
-
-      <span class="px-4 py-2 border border-gray-300 rounded-full text-sm text-gray-700">
-        Performance Ads Optimizing
-      </span>
+      <a href="#"
+        class="inline-flex items-center gap-2 bg-black text-white px-7 py-4 rounded-full text-lg font-medium hover:opacity-90 transition">
+        Mari Berkolaborasi →
+      </a>
 
     </div>
 
